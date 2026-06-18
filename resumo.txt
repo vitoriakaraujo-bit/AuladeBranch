@@ -1,0 +1,2 @@
+aprendi sobre os comando, o comando branch serve pra criar branch, o comando git switch ele muda de branch
+e na aula de hoje nos usamos esses comandos dentre outros
